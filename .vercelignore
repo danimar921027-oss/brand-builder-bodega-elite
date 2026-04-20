@@ -1,0 +1,6 @@
+audit-results
+scripts/audit.mjs
+scripts/clean_logo.py
+scripts/generate_icons.py
+Gemini_Generated_Image_*.png
+.next/cache
